@@ -1,5 +1,5 @@
 {
-    "name": "sahril2nd",
+    "name": "@whiskeysockets/baileys",
     "version": "1.0.2",
     "description": "A WebSockets library for interacting with WhatsApp Web.",
     "keywords": [
