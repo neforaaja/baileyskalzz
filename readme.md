@@ -427,7 +427,7 @@ Because this library offers high stability, full features, and an actively impro
     <td align="center">
       <a href="https://github.com/neforaaja">
         <img src="https://img3.pixhost.to/images/7098/803501483_akoya-md.jpg" width="80px;" style="border-radius:50%;" alt="Main contributor"/>
-        <br /><sub><b>S A H R I L</b></sub>
+        <br /><sub><b>K A L Z Z</b></sub>
       </a>
     </td>
   </tr>
