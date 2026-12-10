@@ -7,10 +7,10 @@
         "whatsapp",
         "whatsapp-baileys"
     ],
-    "homepage": "https://github.com/sahrilcode",
+    "homepage": "https://github.com/neforaaja",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/sahrilcode/baileys.git"
+        "url": "git+https://github.com/neforaaja/baileys.git"
     },
     "license": "MIT",
     "author": "kalzz",

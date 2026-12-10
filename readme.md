@@ -15,7 +15,7 @@
 </p>
 
 > [!NOTE]
-> `"@whiskeysockets/baileys": "github:sahrilcode/baileys"` is an unofficial WhatsApp Web API library. Not affiliated, not authorized, not maintained, not sponsored, and not endorsed by WhatsApp or Meta.
+> `"@whiskeysockets/baileys": "github:neforaaja/baileys"` is an unofficial WhatsApp Web API library. Not affiliated, not authorized, not maintained, not sponsored, and not endorsed by WhatsApp or Meta.
 >
 > Use Baileys responsibly, and comply with the WhatsApp Terms of Service and applicable laws.
 
@@ -70,7 +70,7 @@ Add it to your `package.json`:
 ```json
 {
   "dependencies": {
-    "@whiskeysockets/baileys": "github:sahrilcode/baileys"
+    "@whiskeysockets/baileys": "github:neforaaja/baileys"
   }
 }
 ```
@@ -137,14 +137,14 @@ console.log("Ur pairing code : " + code);
 // relayMessage — sends a raw message object
 (async () => {
 	await client.relayMessage(m.chat, {
-		conversation: 'sahril2nd'
+		conversation: 'kalzz'
 	});
 })();
 
 // sendMessage — the standard way to send a message
 (async () => {
 	await client.sendMessage(m.chat, {
-		text: 'sahril2nd'
+		text: 'kalzz'
 	});
 })();
 ```
@@ -248,7 +248,7 @@ console.log("Ur pairing code : " + code);
 (async () => {
 	await client.relayMessage(m.chat, {
 		extendedTextMessage: {
-			text: 'sahril2nd'
+			text: 'kalzz'
 		}
 	}, {
 		ptcp: true
@@ -261,7 +261,7 @@ console.log("Ur pairing code : " + code);
 ```javascript
 (async () => {
 	await client.sendMessage(m.chat, {
-		text: 'sahril2nd'
+		text: 'kalzz'
 	}, {
 		ptcp: true
 	});
@@ -276,7 +276,7 @@ console.log("Ur pairing code : " + code);
 await client.sendRich(m.chat, {
   header: {
     disclaimer: true,
-    disclaimerText: "t.me/sahril2nd",
+    disclaimerText: "t.me/kalzz",
     title: "fuck n!gga"
   },
   body: {
@@ -294,7 +294,7 @@ await client.sendRich(m.chat, {
 
 # Message Builder
 
-MessageBuilder v4.7 is included directly in `"github:sahrilcode/baileys"`.
+MessageBuilder v4.7 is included directly in `"github:neforaaja/baileys"`.
 
 ## Import
 
@@ -322,17 +322,17 @@ const {
 const { MB } = require('@whiskeysockets/baileys')
 
 const rich = new MB.AIRich(sock)
-  .setTitle('sahril2nd')
+  .setTitle('kalzz')
   .setFooter('Dibuat dengan AIRich')
   .addText('Halo! Ini respons rich.')
-  .addCode('javascript', `console.log('Halo sahril2nd')`)
+  .addCode('javascript', `console.log('Halo kalzz')`)
   .addTable([
     ['Fitur', 'Status'],
     ['Button', 'Tersedia'],
     ['Carousel', 'Tersedia'],
     ['AIRich', 'Eksperimental']
   ])
-  .addSuggest(['List Menu', 'Help', 'About sahril2nd'])
+  .addSuggest(['List Menu', 'Help', 'About kalzz'])
 
 await rich.send(jid)
 ```
@@ -351,10 +351,10 @@ const { MB } = require('@whiskeysockets/baileys')
 const msg = new MB.Button(client)
   .setTitle('Select Menu')
   .setBody('Pilih salah satu di bawah.')
-  .setFooter('t.me/sahril2nd')
+  .setFooter('t.me/kalzz')
   .addReply('Ping', 'ping')
   .addUrl('Buka Website', 'https://example.com')
-  .addCopy('Salin Kode', 'sahril2nd')
+  .addCopy('Salin Kode', 'kalzz')
 
 await msg.send(m.chat)
 ```
@@ -369,10 +369,10 @@ await msg.send(m.chat)
 const { MB } = require('@whiskeysockets/baileys')
 
 const message = new MB.ButtonV2(client)
-  .setTitle('sahril2nd')
+  .setTitle('kalzz')
   .setSubtitle('WhatsApp Bot')
   .setBody('Pilih satu tindakan.')
-  .setFooter('sahril2nd')
+  .setFooter('kalzz')
   .setThumbnail('https://example.com/xxx.jpg')
   .addButton('Menu', 'menu')
   .addButton('Ping', 'ping')
@@ -425,7 +425,7 @@ Because this library offers high stability, full features, and an actively impro
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/sahrilcode">
+      <a href="https://github.com/neforaaja">
         <img src="https://img3.pixhost.to/images/7098/803501483_akoya-md.jpg" width="80px;" style="border-radius:50%;" alt="Main contributor"/>
         <br /><sub><b>S A H R I L</b></sub>
       </a>
@@ -440,17 +440,17 @@ Because this library offers high stability, full features, and an actively impro
 Have questions, suggestions, or need help with this project? Feel free to reach out through the channels below.
 
 <p align="center">
-  <a href="https://t.me/sahril2nd">
+  <a href="https://t.me/kalzz">
     <img src="https://img.shields.io/badge/Telegram-Contact%20Developer-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
   <a href="https://whatsapp.com/channel/0029Vb9jLVwJUM2WHAO4Ak1q">
     <img src="https://img.shields.io/badge/WhatsApp-Official%20Channel-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Channel"/>
   </a>
-  <a href="https://t.me/sahril2nd">
+  <a href="https://t.me/kalzz">
     <img src="https://img.shields.io/badge/Telegram-Updates-2CA5E0?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"/>
   </a>
 </p>
 
 <p align="center">
-  <sub>Developed and maintained by <a href="https://github.com/sahrilcode">sahril2nd</a>.</sub>
+  <sub>Developed and maintained by <a href="https://github.com/neforaaja">kalzz</a>.</sub>
 </p>
