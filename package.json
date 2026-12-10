@@ -1,6 +1,6 @@
 {
     "name": "@whiskeysockets/baileys",
-    "version": "1.0.2",
+    "version": "7.0.0-rc14-kalzz",
     "description": "A WebSockets library for interacting with WhatsApp Web.",
     "keywords": [
         "baileys",
@@ -13,7 +13,7 @@
         "url": "git+https://github.com/sahrilcode/baileys.git"
     },
     "license": "MIT",
-    "author": "Sahril2ndxsynC",
+    "author": "kalzz",
     "main": "lib/index.js",
     "files": [
         "lib/**/*",
