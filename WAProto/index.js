@@ -91812,6 +91812,7 @@ export const proto = $root.proto = (() => {
          * @interface IMemberLabel
          * @property {string|null} [label] MemberLabel label
          * @property {number|Long|null} [labelTimestamp] MemberLabel labelTimestamp
+         * @property {boolean|null} [showAdminBadge] MemberLabel showAdminBadge
          */
 
         /**
@@ -91845,6 +91846,14 @@ export const proto = $root.proto = (() => {
          */
         MemberLabel.prototype.labelTimestamp = null;
 
+        /**
+         * MemberLabel showAdminBadge.
+         * @member {boolean|null|undefined} showAdminBadge
+         * @memberof proto.MemberLabel
+         * @instance
+         */
+        MemberLabel.prototype.showAdminBadge = null;
+
         // OneOf field names bound to virtual getters and setters
         var $oneOfFields;
 
@@ -91857,6 +91866,12 @@ export const proto = $root.proto = (() => {
         // Virtual OneOf for proto3 optional field
         Object.defineProperty(MemberLabel.prototype, "_labelTimestamp", {
             get: $util.oneOfGetter($oneOfFields = ["labelTimestamp"]),
+            set: $util.oneOfSetter($oneOfFields)
+        });
+
+        // Virtual OneOf for proto3 optional field
+        Object.defineProperty(MemberLabel.prototype, "_showAdminBadge", {
+            get: $util.oneOfGetter($oneOfFields = ["showAdminBadge"]),
             set: $util.oneOfSetter($oneOfFields)
         });
 
@@ -91888,6 +91903,8 @@ export const proto = $root.proto = (() => {
                 writer.uint32(/* id 1, wireType 2 =*/10).string(message.label);
             if (message.labelTimestamp != null && Object.hasOwnProperty.call(message, "labelTimestamp"))
                 writer.uint32(/* id 2, wireType 0 =*/16).int64(message.labelTimestamp);
+            if (message.showAdminBadge != null && Object.hasOwnProperty.call(message, "showAdminBadge"))
+                writer.uint32(/* id 3, wireType 0 =*/24).bool(message.showAdminBadge);
             return writer;
         };
 
@@ -91930,6 +91947,10 @@ export const proto = $root.proto = (() => {
                     }
                 case 2: {
                         message.labelTimestamp = reader.int64();
+                        break;
+                    }
+                case 3: {
+                        message.showAdminBadge = reader.bool();
                         break;
                     }
                 default:
@@ -91978,6 +91999,11 @@ export const proto = $root.proto = (() => {
                 if (!$util.isInteger(message.labelTimestamp) && !(message.labelTimestamp && $util.isInteger(message.labelTimestamp.low) && $util.isInteger(message.labelTimestamp.high)))
                     return "labelTimestamp: integer|Long expected";
             }
+            if (message.showAdminBadge != null && message.hasOwnProperty("showAdminBadge")) {
+                properties._showAdminBadge = 1;
+                if (typeof message.showAdminBadge !== "boolean")
+                    return "showAdminBadge: boolean expected";
+            }
             return null;
         };
 
@@ -92004,6 +92030,8 @@ export const proto = $root.proto = (() => {
                     message.labelTimestamp = object.labelTimestamp;
                 else if (typeof object.labelTimestamp === "object")
                     message.labelTimestamp = new $util.LongBits(object.labelTimestamp.low >>> 0, object.labelTimestamp.high >>> 0).toNumber();
+            if (object.showAdminBadge != null)
+                message.showAdminBadge = Boolean(object.showAdminBadge);
             return message;
         };
 
@@ -92032,6 +92060,11 @@ export const proto = $root.proto = (() => {
                     object.labelTimestamp = options.longs === String ? $util.Long.prototype.toString.call(message.labelTimestamp) : options.longs === Number ? new $util.LongBits(message.labelTimestamp.low >>> 0, message.labelTimestamp.high >>> 0).toNumber() : message.labelTimestamp;
                 if (options.oneofs)
                     object._labelTimestamp = "labelTimestamp";
+            }
+            if (message.showAdminBadge != null && message.hasOwnProperty("showAdminBadge")) {
+                object.showAdminBadge = message.showAdminBadge;
+                if (options.oneofs)
+                    object._showAdminBadge = "showAdminBadge";
             }
             return object;
         };

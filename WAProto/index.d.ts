@@ -30121,6 +30121,9 @@ export namespace proto {
 
         /** MemberLabel labelTimestamp */
         labelTimestamp?: (number|Long|null);
+
+        /** MemberLabel showAdminBadge */
+        showAdminBadge?: (boolean|null);
     }
 
     /** Represents a MemberLabel. */
@@ -30137,6 +30140,9 @@ export namespace proto {
 
         /** MemberLabel labelTimestamp. */
         public labelTimestamp?: (number|Long|null);
+
+        /** MemberLabel showAdminBadge. */
+        public showAdminBadge?: (boolean|null);
 
         /**
          * Creates a new MemberLabel instance using the specified properties.
